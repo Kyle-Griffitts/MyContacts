@@ -1,0 +1,11 @@
+﻿@inject NavigationManager Navigation
+
+@code {
+    protected override void OnInitialized()
+    {
+        // Build a relative returnUrl from the current absolute URI
+        var relative = Navigation.ToBaseRelativePath(Navigation.Uri);
+        var returnUrl = Uri.EscapeDataString(string.IsNullOrEmpty(relative) ? "/" : "/" + relative);
+        Navigation.NavigateTo($"/login?returnUrl={returnUrl}", true);
+    }
+}

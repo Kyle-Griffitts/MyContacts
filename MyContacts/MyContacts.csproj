@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\MyContacts.SharedLibrary\MyContacts.SharedLibrary.csproj" />
     <ProjectReference Include="..\MyContacts.Client\MyContacts.Client.csproj" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.10" />
   </ItemGroup>
